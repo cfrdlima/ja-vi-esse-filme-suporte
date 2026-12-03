@@ -15,7 +15,7 @@ O app usa a API do **The Movie Database (TMDB)**, mas não é endossado, certifi
 ## 2. Resumo
 
 - O app **não tem servidor próprio**. O seu aparelho busca os dados de filmes direto no TMDB.
-- A **conta é opcional** e só existe se você entrar com o Google. Sem conta, você busca e abre filmes normalmente, e o app não guarda dados seus fora do aparelho.
+- A **conta é opcional** e só existe se você entrar com o Google. Sem conta, você busca e abre filmes normalmente; fora do aparelho, só o TMDB recebe o necessário para mostrar os filmes (seção 3.1) e, se você ligar os relatórios de erro, o Google recebe os relatórios (seção 3.3).
 - Com a conta, os dados dela e os filmes que você marca ficam guardados no **Firebase**, um serviço do Google; os filmes marcados ficam em servidores em São Paulo (seção 3.2).
 - O app **não usa** analytics, anúncios, localização, câmera, microfone nem contatos.
 - O app **não vende** dados. Ele só os compartilha com o TMDB, que fornece o conteúdo, e com o Google, que opera o login, o armazenamento da conta, o e-mail de contato e, se você ligar, os relatórios de erro (seção 6).
