@@ -1,6 +1,6 @@
-# Já Vi Esse Filme — suporte
+# Já vi este filme ? — suporte
 
-Repositório público de suporte do app Android **Já Vi Esse Filme**. Ele não contém código do app.
+Repositório público de suporte do app Android **Já vi este filme ?**. Ele não contém código do app.
 
 - **Política de privacidade:** <https://cfrdlima.github.io/ja-vi-esse-filme-suporte/>
 - **Excluir a conta:** <https://cfrdlima.github.io/ja-vi-esse-filme-suporte/excluir-conta/>

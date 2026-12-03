@@ -1,11 +1,11 @@
 ---
-description: Como excluir a sua conta do app Já Vi Esse Filme, o que é apagado e o que fica guardado por um tempo
+description: Como excluir a sua conta do app "Já vi este filme ?", o que é apagado e o que fica guardado por um tempo
 ---
-# Excluir a conta — Já Vi Esse Filme
+# Excluir a conta — Já vi este filme ?
 
-**App:** Já Vi Esse Filme (Android) · **Desenvolvedor:** Claudinei de Lima
+**App:** Já vi este filme ? (Android) · **Desenvolvedor:** Claudinei de Lima
 
-Esta página explica como excluir a sua conta do app **Já Vi Esse Filme** e os dados ligados a ela, o que é apagado, o que fica guardado por um tempo e em quanto tempo o pedido é atendido.
+Esta página explica como excluir a sua conta do app **Já vi este filme ?** e os dados ligados a ela, o que é apagado, o que fica guardado por um tempo e em quanto tempo o pedido é atendido.
 
 A conta é opcional. Ela existe só se você entrou com o Google no Perfil do app. Sem conta, o app não guarda dados seus fora do aparelho. Para apagar o que fica no aparelho, desinstale o app.
 
@@ -23,21 +23,23 @@ O app apaga os dados da lista abaixo e a conta, e mostra "Sua conta foi excluíd
 Se você não tem mais o app ou não consegue abri-lo, peça a exclusão por e-mail:
 
 1. Escreva para **xbtechnologies.app@gmail.com** **a partir do endereço da conta Google** que você usou para entrar no app. É assim que conferimos que a conta é sua.
-2. Use o assunto **Excluir minha conta — Já Vi Esse Filme**. Não precisa mandar mais nenhum dado.
+2. Se puder, use o assunto **Excluir minha conta — Já vi este filme ?**. Pedidos com outro assunto, inclusive com o nome antigo do app, "Já Vi Esse Filme", também são atendidos. Não precisa mandar mais nenhum dado.
 3. Antes de apagar, mandamos uma mensagem para esse endereço pedindo que você confirme o pedido. Basta responder.
 4. Depois da sua confirmação, apagamos a conta e mandamos uma resposta. O atendimento termina em até **15 dias** depois do recebimento do pedido, sem contar o tempo de espera da sua confirmação.
 
 Se o pedido vier de outro endereço, pedimos que você escreva de novo do endereço da conta. Não excluímos uma conta sem essa confirmação.
 
-Para atender o pedido, o responsável pelo app vê no console do Firebase o e-mail e o identificador da conta e os filmes marcados, só para apagá-los.
+Para atender o pedido, o responsável pelo app vê no console do Firebase o e-mail e o identificador da conta e os filmes marcados, com as notas e os dias, e as listas, com os nomes, só para apagá-los.
 
 No pedido por e-mail, o acesso do app à sua conta Google continua lá até você removê-lo em <https://myaccount.google.com/permissions>. Pelo app, essa remoção é tentada sozinha.
 
 ## O que é apagado
 
 - os filmes que você marcou como **assistidos**, **quero assistir** e **favoritos**, com as datas em que cada marca entrou;
-- o título e o caminho do pôster de cada filme marcado, copiados do TMDB (o app nunca guarda a imagem);
-- a sua conta no app, no Firebase Authentication: nome, e-mail, endereço da foto, o identificador da conta e as datas de criação e do último acesso.
+- a nota e o dia em que você assistiu, nos filmes assistidos em que você os deu;
+- as suas **listas**, com os nomes e os filmes de cada uma;
+- o título e o caminho do pôster de cada filme marcado ou posto numa lista, copiados do TMDB (o app nunca guarda a imagem);
+- a sua conta no app, no Firebase Authentication: nome, e-mail, endereço da foto, o identificador da sua conta Google, o identificador da conta no app e as datas de criação e do último acesso.
 
 Pelo app, ele também tenta revogar o acesso do app à sua conta Google e apaga a cópia local desses dados no aparelho. Se a revogação não acontecer, você pode removê-la em <https://myaccount.google.com/permissions>.
 
@@ -46,7 +48,7 @@ O app não envia dados da sua conta ao TMDB, então não há nada para apagar l�
 ## O que fica guardado por um tempo
 
 - **Backups e registros do Google.** Os dados ficam no Firebase, um serviço do Google. Depois da exclusão, o Google os remove dos sistemas ativos e dos backups em até cerca de **180 dias**, e guarda os endereços IP dos acessos ao login por algumas semanas. Por isso não prometemos um apagamento imediato de todas as cópias.
-- **Outros aparelhos.** Se a conta estiver aberta em outro aparelho, ele guarda uma cópia local das marcas até você sair da conta nele, ou até o app perceber que a conta não existe mais e você abri-lo de novo. Saia da conta nos outros aparelhos antes de excluir. Uma marca feita em outro aparelho logo depois da exclusão pode ficar guardada sem conta ligada a ela. Se isso acontecer, peça por e-mail: apagamos todos os dados que ficaram sem conta.
+- **Outros aparelhos.** Se a conta estiver aberta em outro aparelho, ele guarda uma cópia local das marcas, das notas, dos dias e das listas até você sair da conta nele, ou até o app perceber que a conta não existe mais e você abri-lo de novo. Saia da conta nos outros aparelhos antes de excluir. Uma marca ou uma lista feita em outro aparelho logo depois da exclusão pode ficar guardada sem conta ligada a ela. Uma limpeza feita uma vez por mês apaga esses dados, e você também pode pedir por e-mail: apagamos todos os dados que ficaram sem conta.
 - **O seu e-mail de pedido.** Se você pediu por e-mail, guardamos as mensagens do pedido por **6 meses** depois do atendimento, como registro de que ele foi atendido. Depois desse prazo, elas são apagadas.
 
 ## Dúvidas
